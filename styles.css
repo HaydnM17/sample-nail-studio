@@ -164,7 +164,7 @@ button, input, textarea { font: inherit; color: inherit; }
 .env > * { position: absolute; inset: 0; }
 
 .env-poster {
-  background-image: var(--poster, none);
+  background-image: var(--poster, url("assets/nails-15.jpg"));
   background-size: cover;
   background-position: var(--poster-pos, 50% 45%);
   filter: saturate(.85);
